@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LoBster Messenger</title>
+  <link rel="stylesheet" href="actualite.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">LOBSTER</div>
+    <nav>
+      <a href="#">Accueil</a>
+      <a href="profil.html">Profil</a>
+      <a href="settings.html">Réglages</a>
+      <a href="index.html" id="logoutBtn">Déconnexion</a>
+    </nav>
+  </header>
+
+  <main class="messagerie">
+    <!-- Colonne gauche : contacts -->
+    <aside class="contacts">
+      <h2>Contacts</h2>
+      <ul>
+        <li><img src="img/marie.jpg" alt="Marie" /><span>Marie Curie</span></li>
+        <li><img src="img/jean.jpg" alt="Jean" /><span>Jean Dupont</span></li>
+        <li><img src="img/aris.jpg" alt="Aris" /><span>Aris</span></li>
+      </ul>
+    </aside>
+
+    <!-- Colonne centrale : messages -->
+    <section class="messages">
+      <h2>Conversation avec Marie</h2>
+      <div class="chat" id="chat">
+        <div class="message received">Salut Aris ! 😊</div>
+        <div class="message sent">Coucou Marie, ça va ?</div>
+      </div>
+      <div class="input-box">
+        <input type="text" id="messageInput" placeholder="Écris ton message..." />
+        <button id="sendBtn">Envoyer</button>
+      </div>
+    </section>
+
+    <!-- Colonne droite : suggestions -->
+    <aside class="suggestions">
+      <h2>Tu pourrais connaître</h2>
+      <ul>
+        <li><img src="img/ada.jpg" alt="Ada" /><span>Ada Lovelace</span></li>
+        <li><img src="img/elon.jpg" alt="Elon" /><span>Elon Musk</span></li>
+        <li><img src="img/sofia.jpg" alt="Sofia" /><span>Sofia</span></li>
+      </ul>
+    </aside>
+  </main>
+
+  <script src="actualite.js"></script>
+</body>
+</html>
